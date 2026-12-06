@@ -18,6 +18,8 @@ class Whsp < Formula
 
   def install
     bin.install "bin/whsp"
+    # The licences of the libraries the binary includes, which the archive carries beside bin/.
+    doc.install "THIRD-PARTY-LICENCES.txt"
   end
 
   test do
