@@ -33,7 +33,7 @@ A Mac with Apple silicon, or Linux on x86-64 or arm64 with [Homebrew on Linux](h
 ## Releasing
 
 1. In `whsp`: `scripts/dist.sh` builds the archives for macOS arm64 and Linux x64 and arm64 at `whsp.version`, with
-   `SHA256SUMS`; they're attached to release `v<version>` at
-   [whsp-dev/whsp-releases](https://github.com/whsp-dev/whsp-releases/releases).
+   `SHA256SUMS`, the macOS one signed and notarised; they're attached to whsp's
+   [release](https://github.com/whsp-dev/whsp/releases) `v<version>`.
 2. Here: the version in the three `url`s and the sha256s from `SHA256SUMS` in `Formula/whsp.rb`, then
    `brew audit --strict --online whsp-dev/whsp/whsp`, `brew install whsp-dev/whsp/whsp` and `brew test whsp`.

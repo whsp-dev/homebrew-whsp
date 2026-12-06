@@ -3,8 +3,8 @@
 class Whsp < Formula
   desc "Command-line client for end-to-end encrypted push notifications"
   homepage "https://whsp.dev/"
-  # Prebuilt Kotlin/Native binaries from whsp's scripts/dist.sh, released at github.com/whsp-dev/whsp-releases (the
-  # source stays private); each release's SHA256SUMS has the sha256s to put here.
+  # Prebuilt Kotlin/Native binaries from whsp's scripts/dist.sh (the macOS one signed and notarised), attached to
+  # whsp's GitHub release; its SHA256SUMS has the sha256s to put here.
   # PolyForm Strict 1.0.0 with two additional permissions (whsp's LICENSE): no SPDX identifier covers it.
   license :cannot_represent
 
@@ -16,20 +16,20 @@ class Whsp < Formula
   # On a Mac, Apple silicon only: there's no Intel build. Linux has x86-64 and arm64.
   on_macos do
     on_arm do
-      url "https://github.com/whsp-dev/whsp-releases/releases/download/v1.0.1/whsp-1.0.1-macos-arm64.tar.gz"
-      sha256 "c652fb4d2a807caede995b7797db9c1d4961ef4e6efebd70eb999249dbafc2de"
+      url "https://github.com/whsp-dev/whsp/releases/download/v1.0.1/whsp-1.0.1-macos-arm64.tar.gz"
+      sha256 "92cca6581f8b346f3a62844871c15c6583f9121f2f81cce99b6965f955eb5c39"
     end
     depends_on arch: :arm64
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/whsp-dev/whsp-releases/releases/download/v1.0.1/whsp-1.0.1-linux-x64.tar.gz"
-      sha256 "05ed6efccd8c450eae3641f8a10e922f56b3a5e137557eb16ba5e469e517d781"
+      url "https://github.com/whsp-dev/whsp/releases/download/v1.0.1/whsp-1.0.1-linux-x64.tar.gz"
+      sha256 "1ed77ddde44c9b2493339935a213e7a423293da56c5061f7da8072ec99e6bcd4"
     end
     on_arm do
-      url "https://github.com/whsp-dev/whsp-releases/releases/download/v1.0.1/whsp-1.0.1-linux-arm64.tar.gz"
-      sha256 "b470c44c38537f50a669893a4a95a7c21381b50dff98421b16e929d6a425a8b2"
+      url "https://github.com/whsp-dev/whsp/releases/download/v1.0.1/whsp-1.0.1-linux-arm64.tar.gz"
+      sha256 "dd85cff0287261a8667ccb65e22c5db541dee0b7a1c9a07d8bb524d1ff936a72"
     end
     depends_on "zlib"
   end
