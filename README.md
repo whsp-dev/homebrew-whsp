@@ -12,7 +12,7 @@ Or tap it first: `brew tap whsp-dev/whsp`, then `brew install whsp`.
 
 | Name       | Kind    | Installs                                                                  |
 | ---------- | ------- | ------------------------------------------------------------------------- |
-| `whsp`     | formula | The `whsp` command-line client, and its third-party licences in its docs  |
+| `whsp`     | formula | The `whsp` command-line client, with its licence and third-party licences |
 | `whsp-app` | cask    | Not yet: the name kept for a desktop app, if there is one                 |
 
 The desktop app gets its own name because a formula and a cask called the same would make `brew install whsp` ambiguous;

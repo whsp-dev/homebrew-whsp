@@ -6,6 +6,8 @@ class Whsp < Formula
   # A prebuilt Kotlin/Native binary from whsp's scripts/dist.sh, which prints the sha256 to put here at each release.
   url "https://github.com/whsp-dev/whsp/releases/download/v0.1.0/whsp-0.1.0-macos-arm64.tar.gz"
   sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  # PolyForm Strict 1.0.0 with two additional permissions (whsp's LICENSE): no SPDX identifier covers it.
+  license :cannot_represent
 
   livecheck do
     url :stable
@@ -18,8 +20,8 @@ class Whsp < Formula
 
   def install
     bin.install "bin/whsp"
-    # The licences of the libraries the binary includes, which the archive carries beside bin/.
-    doc.install "THIRD-PARTY-LICENCES.txt"
+    # whsp's licence and those of the libraries the binary includes, which the archive carries beside bin/.
+    doc.install "LICENSE", "THIRD-PARTY-LICENCES.txt"
   end
 
   test do
