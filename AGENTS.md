@@ -8,8 +8,8 @@ holds only what Homebrew reads: no binaries, no build scripts.
 
 ## What lives here
 
-- `Formula/whsp.rb`: the `whsp` command-line client, a prebuilt Kotlin/Native binary. Apple silicon only until whsp's Linux
-  builds have been linked and run (whsp R1). `whsp-server` is never packaged here: self-hosters build it themselves.
+- `Formula/whsp.rb`: the `whsp` command-line client, a prebuilt Kotlin/Native binary for Apple silicon and for Linux on
+  x86-64 and arm64, from github.com/whsp-dev/whsp-releases. `whsp-server` is never packaged here: self-hosters build it themselves.
 - `Casks/whsp-app.rb`, later: a desktop app, if there is one. Never a cask called `whsp`: a formula and a cask with one name
   make `brew install whsp` ambiguous (Homebrew's `tailscale` / `tailscale-app` and `ollama` / `ollama-app` do the same).
 - `README.md`: for people installing. A change to what the formula installs updates it in the same commit.
@@ -35,9 +35,9 @@ holds only what Homebrew reads: no binaries, no build scripts.
 
 ## Releasing
 
-1. In whsp: `scripts/dist.sh <version>`, then attach `build/dist/whsp-<version>-macos-arm64.tar.gz` to the GitHub release
-   `v<version>`.
-2. Here: the version in `url` and the printed `sha256` in `Formula/whsp.rb`, checked as above against the uploaded archive.
+1. In whsp: `scripts/dist.sh`, then attach the archives and `SHA256SUMS` from `build/dist` to release `v<version>` at
+   github.com/whsp-dev/whsp-releases.
+2. Here: the version in the three `url`s and their sha256s from `SHA256SUMS` in `Formula/whsp.rb`, checked as above.
 3. Commit `chore(formula): bump whsp to <version>`.
 
 ## Commits

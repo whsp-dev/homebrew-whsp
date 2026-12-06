@@ -20,7 +20,7 @@ Homebrew's own `tailscale` / `tailscale-app` and `ollama` / `ollama-app` work th
 
 ## The CLI
 
-`whsp login` signs this Mac in through your browser; `whsp pub` and `whsp sub` send and read notifications. It talks to
+`whsp login` signs this machine in through your browser; `whsp pub` and `whsp sub` send and read notifications. It talks to
 `https://whsp.dev` unless you pass `--server` or set `WHSP_SERVER`. `whsp --help` has the rest.
 
 The relay, `whsp-server`, isn't packaged here: to run your own, build it from the
@@ -28,11 +28,12 @@ The relay, `whsp-server`, isn't packaged here: to run your own, build it from th
 
 ## Requirements
 
-A Mac with Apple silicon. Linux will follow.
+A Mac with Apple silicon, or Linux on x86-64 or arm64 with [Homebrew on Linux](https://docs.brew.sh/Homebrew-on-Linux).
 
 ## Releasing
 
-1. In `whsp`: `scripts/dist.sh <version>` builds `build/dist/whsp-<version>-macos-arm64.tar.gz` and prints its sha256.
-2. Attach the archive to the GitHub release `v<version>`.
-3. Here: set the version in `url` and the printed `sha256` in `Formula/whsp.rb`, then
+1. In `whsp`: `scripts/dist.sh` builds the archives for macOS arm64 and Linux x64 and arm64 at `whsp.version`, with
+   `SHA256SUMS`; they're attached to release `v<version>` at
+   [whsp-dev/whsp-releases](https://github.com/whsp-dev/whsp-releases/releases).
+2. Here: the version in the three `url`s and the sha256s from `SHA256SUMS` in `Formula/whsp.rb`, then
    `brew audit --strict --online whsp-dev/whsp/whsp`, `brew install whsp-dev/whsp/whsp` and `brew test whsp`.
