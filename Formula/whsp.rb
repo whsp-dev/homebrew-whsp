@@ -3,6 +3,8 @@
 class Whsp < Formula
   desc "Command-line client for end-to-end encrypted push notifications"
   homepage "https://whsp.dev/"
+  # Stated, not guessed: from the archive names Homebrew would read the 64 in linux-x64 and linux-arm64 as the version.
+  version "1.2.0"
   # Prebuilt Kotlin/Native binaries from whsp's scripts/dist.sh (the macOS one signed and notarised), attached to
   # whsp's GitHub release; its SHA256SUMS has the sha256s to put here.
   # PolyForm Strict 1.0.0 with two additional permissions (whsp's LICENSE): no SPDX identifier covers it.
