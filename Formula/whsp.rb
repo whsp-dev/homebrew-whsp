@@ -27,11 +27,11 @@ class Whsp < Formula
   on_linux do
     on_intel do
       url "https://github.com/whsp-dev/whsp/releases/download/v1.2.0/whsp-1.2.0-linux-x64.tar.gz"
-      sha256 "f1102f5454331a4c2db096318ae87aefbedf44c2e9999b1a54bcc9fe2cb95861"
+      sha256 "5f097b4034b67f796fc4208df693f239d6327b53aff7e764fd4da1909aaccea8"
     end
     on_arm do
       url "https://github.com/whsp-dev/whsp/releases/download/v1.2.0/whsp-1.2.0-linux-arm64.tar.gz"
-      sha256 "cde5902fca2c6cd5c77553c3e635a94d3a204aff00ec60f03c3b7f6f36b04f35"
+      sha256 "cbabb05f74cb007e5ec90fffe32229e516d4d17d2a387394e8859a176f349dee"
     end
     depends_on "zlib"
   end
