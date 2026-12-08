@@ -16,20 +16,20 @@ class Whsp < Formula
   # On a Mac, Apple silicon only: there's no Intel build. Linux has x86-64 and arm64.
   on_macos do
     on_arm do
-      url "https://github.com/whsp-dev/whsp/releases/download/v1.0.1/whsp-1.0.1-macos-arm64.tar.gz"
-      sha256 "92cca6581f8b346f3a62844871c15c6583f9121f2f81cce99b6965f955eb5c39"
+      url "https://github.com/whsp-dev/whsp/releases/download/v1.2.0/whsp-1.2.0-macos-arm64.tar.gz"
+      sha256 "daa77a570feedeb1a9e844afd177399e0bcd97b2a377ce8b44ac3bcf8607d3dd"
     end
     depends_on arch: :arm64
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/whsp-dev/whsp/releases/download/v1.0.1/whsp-1.0.1-linux-x64.tar.gz"
-      sha256 "1ed77ddde44c9b2493339935a213e7a423293da56c5061f7da8072ec99e6bcd4"
+      url "https://github.com/whsp-dev/whsp/releases/download/v1.2.0/whsp-1.2.0-linux-x64.tar.gz"
+      sha256 "6d57aadb48dd8f861fce4e578d9ad1a922430694fdbdab5fef8e70afdd8c081b"
     end
     on_arm do
-      url "https://github.com/whsp-dev/whsp/releases/download/v1.0.1/whsp-1.0.1-linux-arm64.tar.gz"
-      sha256 "dd85cff0287261a8667ccb65e22c5db541dee0b7a1c9a07d8bb524d1ff936a72"
+      url "https://github.com/whsp-dev/whsp/releases/download/v1.2.0/whsp-1.2.0-linux-arm64.tar.gz"
+      sha256 "748cb9844c51e9d969f2ba0a4147cc469e53858733981f0ade77c8604d6c79d7"
     end
     depends_on "zlib"
   end
