@@ -4,7 +4,7 @@ class Whsp < Formula
   desc "Command-line client for end-to-end encrypted push notifications"
   homepage "https://whsp.dev/"
   # Stated, not guessed: Homebrew would read the 64 in linux-x64 and linux-arm64 as the version.
-  version "1.2.0"
+  version "1.3.1"
   # Prebuilt Kotlin/Native binaries from whsp's scripts/dist.sh (the macOS one signed and notarised), attached to
   # whsp's GitHub release; its SHA256SUMS has the sha256s to put here.
   # PolyForm Strict 1.0.0 with two additional permissions (whsp's LICENSE): no SPDX identifier covers it.
@@ -18,20 +18,20 @@ class Whsp < Formula
   # On a Mac, Apple silicon only: there's no Intel build. Linux has x86-64 and arm64.
   on_macos do
     on_arm do
-      url "https://github.com/whsp-dev/whsp/releases/download/v1.2.0/whsp-1.2.0-macos-arm64.tar.gz"
-      sha256 "daa77a570feedeb1a9e844afd177399e0bcd97b2a377ce8b44ac3bcf8607d3dd"
+      url "https://github.com/whsp-dev/whsp/releases/download/v1.3.1/whsp-1.3.1-macos-arm64.tar.gz"
+      sha256 "de733c63f1591c2534d6f7cd06ceaf3afb4acea460e541939dd772b838d76132"
     end
     depends_on arch: :arm64
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/whsp-dev/whsp/releases/download/v1.2.0/whsp-1.2.0-linux-x64.tar.gz"
-      sha256 "5f097b4034b67f796fc4208df693f239d6327b53aff7e764fd4da1909aaccea8"
+      url "https://github.com/whsp-dev/whsp/releases/download/v1.3.1/whsp-1.3.1-linux-x64.tar.gz"
+      sha256 "facb1365b9b131a9b5671b560ac49fd72be5dc945a8621d0c4676eb19425b8a0"
     end
     on_arm do
-      url "https://github.com/whsp-dev/whsp/releases/download/v1.2.0/whsp-1.2.0-linux-arm64.tar.gz"
-      sha256 "cbabb05f74cb007e5ec90fffe32229e516d4d17d2a387394e8859a176f349dee"
+      url "https://github.com/whsp-dev/whsp/releases/download/v1.3.1/whsp-1.3.1-linux-arm64.tar.gz"
+      sha256 "a5a64b653dd9650be3ec3828283bde5064149f31ed37af0b713e20abb34e33c7"
     end
     depends_on "zlib"
   end
